@@ -57,6 +57,12 @@ const nextConfig: NextConfig = {
         hostname: 'myweekendtrips.com',
         port: '',
         pathname: '/**',
+      },
+      {
+        protocol: 'https',
+        hostname: 'www.seema.com',
+        port: '',
+        pathname: '/**',
       }
     ],
   },
