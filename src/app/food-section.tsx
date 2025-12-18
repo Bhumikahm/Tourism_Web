@@ -12,7 +12,7 @@ export default function FoodSection() {
   const foodImages = PlaceHolderImages.filter(img => foodItems.some(f => f.id === img.id));
 
   return (
-    <SectionWrapper id="food" className="bg-muted">
+    <SectionWrapper id="food" className="bg-muted backdrop-blur-sm">
       <div className="text-center mb-12">
         <h2 className="text-3xl md:text-4xl font-bold text-primary">Food & Cafés</h2>
         <p className="mt-2 text-lg text-muted-foreground">Savor the flavors of Bengaluru's vibrant food culture.</p>

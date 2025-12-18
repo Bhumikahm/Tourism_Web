@@ -6,7 +6,7 @@ export default function CultureSection() {
   const cultureImage = PlaceHolderImages.find(img => img.id === 'culture-festival');
 
   return (
-    <SectionWrapper id="culture" className="bg-muted">
+    <SectionWrapper id="culture" className="bg-muted backdrop-blur-sm">
       <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
         <div className="order-2 lg:order-1">
           <h2 className="text-3xl md:text-4xl font-bold text-primary mb-4">Culture & Festivals</h2>

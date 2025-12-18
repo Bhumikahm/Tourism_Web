@@ -3,7 +3,7 @@ import { Facebook, Instagram, Twitter } from 'lucide-react';
 
 export default function Footer() {
   return (
-    <footer className="bg-muted py-8">
+    <footer className="bg-muted py-8 backdrop-blur-sm">
       <div className="container mx-auto px-4 text-center text-muted-foreground">
         <div className="flex justify-center gap-6 mb-4">
           <Link href="#" aria-label="Twitter" className="hover:text-primary">

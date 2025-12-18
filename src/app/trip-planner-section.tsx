@@ -42,7 +42,7 @@ export default function TripPlannerSection() {
   }, [state, toast]);
 
   return (
-    <SectionWrapper id="trip-planner" className="bg-muted">
+    <SectionWrapper id="trip-planner" className="bg-muted backdrop-blur-sm">
       <div className="text-center mb-12">
         <h2 className="text-3xl md:text-4xl font-bold text-primary inline-flex items-center gap-3">
           <Wand2 className="h-8 w-8" /> AI Trip Planner
