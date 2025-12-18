@@ -6,6 +6,8 @@ const foodItems = [
   { id: 'dosa', title: 'Masala Dosa', description: 'A crispy rice pancake filled with spiced potatoes.' },
   { id: 'idli-vada', title: 'Idli & Vada', description: 'Steamed rice cakes and savory donuts, a breakfast staple.' },
   { id: 'filter-coffee', title: 'Filter Coffee', description: 'The authentic, aromatic coffee of South India.' },
+  { id: 'bisi-bele-bath', title: 'Bisi Bele Bath', description: 'A rich and spicy lentil rice dish, a Karnataka specialty.' },
+  { id: 'rava-idli', title: 'Rava Idli', description: 'Steamed semolina cakes, a popular twist on the classic idli.' },
 ];
 
 export default function FoodSection() {

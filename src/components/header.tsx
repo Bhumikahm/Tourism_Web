@@ -6,6 +6,8 @@ export default function Header() {
   const navLinks = [
     { href: '#attractions', label: 'Attractions' },
     { href: '#food', label: 'Food' },
+    { href: '#chaats', label: 'Chaats' },
+    { href: '#shopping', label: 'Shopping' },
     { href: '#culture', label: 'Culture' },
     { href: '#history', label: 'History' },
     { href: '#guide', label: 'Guide' },

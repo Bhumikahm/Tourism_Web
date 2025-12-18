@@ -27,8 +27,8 @@
     {
       "id": "vidhana-soudha",
       "description": "A monumental Dravidian-style building constructed in 1956. It is the seat of the state legislature of Karnataka and a symbol of state pride.",
-      "imageUrl": "https://images.unsplash.com/photo-1675589412450-571c4a5afe6e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx2aWRoYW5hJTIwc291ZGhhfGVufDB8fHx8MTc2NjA0NDk4OXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "vidhana soudha"
+      "imageUrl": "https://images.unsplash.com/photo-1594009732108-d3db6de69a84?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx2aWRoYW5hJTIwc291ZGhhfGVufDB8fHx8MTc2NjA0NDk4OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vidhana soudha night"
     },
     {
       "id": "iskcon-temple",
@@ -55,9 +55,39 @@
       "imageHint": "filter coffee"
     },
     {
+      "id": "bisi-bele-bath",
+      "description": "A rich and spicy lentil rice dish, a Karnataka specialty.",
+      "imageUrl": "https://images.unsplash.com/photo-1600013020196-4ed9e25e8740?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxiaXNpJTIwYmVsZSUyMGJhdGh8ZW58MHx8fHwxNzY2MDQ4OTU5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bisi bele bath"
+    },
+    {
+      "id": "rava-idli",
+      "description": "Steamed semolina cakes, a popular twist on the classic idli.",
+      "imageUrl": "https://picsum.photos/seed/ravaidli/600/400",
+      "imageHint": "rava idli"
+    },
+    {
+      "id": "pani-puri",
+      "description": "Hollow, crispy spheres filled with tangy water and potatoes.",
+      "imageUrl": "https://images.unsplash.com/photo-1760263051331-0e4d3dafc9ff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwYW5pJTIwcHVyaXxlbnwwfHx8fDE3NjU5OTY5OTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pani puri"
+    },
+    {
+      "id": "masala-puri",
+      "description": "Crushed puris topped with a hot gravy of peas and spices.",
+      "imageUrl": "https://picsum.photos/seed/masalapuri/600/400",
+      "imageHint": "masala puri"
+    },
+    {
+      "id": "shopping-street",
+      "description": "A bustling shopping street in Bengaluru.",
+      "imageUrl": "https://images.unsplash.com/photo-1583394825941-47c3e74b3353?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb21tZXJjaWFsJTIwc3RyZWV0JTIwc2hvcHBpbmd8ZW58MHx8fHwxNzY2MDQ4OTg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "shopping street"
+    },
+    {
       "id": "it-park",
       "description": "A modern IT park in Bengaluru",
-      "imageUrl": "https://images.unsplash.com/photo-1716107368227-3af7ea116260?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxpdCUyMHBhcmt8ZW58MHx8fHwxNzY2MDQ0OTkwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1716107368227-3af7ea116260?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxpdCUyMHBhcmt8ZW58MHx8fHwxNzY2MDQ0OTkwfDA&ixlibrb-4.1.0&q=80&w=1080",
       "imageHint": "it park"
     },
     {
@@ -87,7 +117,7 @@
     {
       "id": "modern-art-gallery",
       "description": "Housed in the heritage Manikyavelu Mansion, this gallery showcases a vast collection of modern Indian art.",
-      "imageUrl": "https://picsum.photos/seed/art/600/400",
+      "imageUrl": "https://images.unsplash.com/photo-1582555172866-f73bb12a2ab3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhcnQlMjBnYWxsZXJ5fGVufDB8fHx8MTc2NjAzNDI0OHww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "art gallery"
     },
     {

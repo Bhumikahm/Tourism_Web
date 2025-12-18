@@ -2,6 +2,8 @@ import Header from '@/components/header';
 import HeroSection from '@/app/hero-section';
 import AttractionsSection from '@/app/attractions-section';
 import FoodSection from '@/app/food-section';
+import ChaatsSection from '@/app/chaats-section';
+import ShoppingSection from '@/app/shopping-section';
 import TechNightlifeSection from '@/app/tech-nightlife-section';
 import CultureSection from '@/app/culture-section';
 import HistorySection from './history-section';
@@ -17,6 +19,8 @@ export default function Home() {
         <HeroSection />
         <AttractionsSection />
         <FoodSection />
+        <ChaatsSection />
+        <ShoppingSection />
         <CultureSection />
         <HistorySection />
         <TechNightlifeSection />
