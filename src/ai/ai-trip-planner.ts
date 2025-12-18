@@ -24,11 +24,11 @@ const ItineraryItemSchema = z.object({
     day: z.number().describe('The day of the activity.'),
     time: z.string().describe('The time of day for the activity (e.g., Morning, Afternoon, Evening).'),
     activity: z.string().describe('The name of the activity or place to visit.'),
-    description: z.string().describe('A brief description of the activity and why it fits the user\'s interests.')
+    description: z.string().describe("A brief description of the activity and why it fits the user's interests.")
 });
 
 const TripPlannerOutputSchema = z.object({
-  itinerary: z.array(ItineraryItemSchema).describe('A personalized itinerary with relevant locations and activities for each day.'),
+  itinerary: z.array(ItineraryItemSchema).describe('A personalized itinerary with relevant locations and activities for each day. If the interests are very specific (e.g., "food"), the itinerary should focus exclusively on that.'),
 });
 
 
