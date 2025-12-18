@@ -75,6 +75,12 @@ const nextConfig: NextConfig = {
         hostname: 'preview.redd.it',
         port: '',
         pathname: '/**',
+      },
+      {
+        protocol: 'https',
+        hostname: 'www.funfoodfrolic.com',
+        port: '',
+        pathname: '/**',
       }
     ],
   },
