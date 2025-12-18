@@ -4,7 +4,7 @@ import { z } from 'zod';
 import { planTrip } from '@/ai/ai-trip-planner';
 
 const planSchema = z.object({
-  interests: z.string().min(10, { message: "Please describe your interests in a bit more detail." }).max(500),
+  interests: z.string().min(1, { message: "Please tell us what you're interested in." }).max(500),
   duration: z.string().min(1, { message: "Please enter the duration of your stay." }).max(50),
 });
 

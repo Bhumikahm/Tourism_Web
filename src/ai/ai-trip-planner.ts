@@ -44,6 +44,7 @@ const prompt = ai.definePrompt({
   output: {schema: TripPlannerOutputSchema},
   prompt: `You are an expert travel guide for Bengaluru, Karnataka.
   A tourist is visiting Bengaluru and wants a personalized itinerary based on their interests and the duration of their stay.
+  Focus the itinerary exclusively on the interests provided. For example, if the user only mentions "food", create a culinary tour.
   Suggest a detailed, day-by-day itinerary that includes relevant locations and activities. Be creative and practical.
   For each item in the itinerary, provide the day, time of day (Morning, Afternoon, Evening), the activity, and a short description.
 
