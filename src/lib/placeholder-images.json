@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "vidhana-soudha",
-      "description": "Vidhana Soudha in Bengaluru illuminated at night",
-      "imageUrl": "https://images.unsplash.com/photo-1594009732108-d3db6de69a84?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx2aWRoYW5hJTIwc291ZGhhfGVufDB8fHx8MTc2NjA0NDk4OXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "vidhana soudha night"
+      "description": "The magnificent Vidhana Soudha in Bengaluru against a cloudy sky.",
+      "imageUrl": "https://images.unsplash.com/photo-1594009732108-d3db6de69a84?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx2aWRoYW5hJTIwc291ZGhhfGVufDB8fHx8MTc3NDQ5NTI3NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vidhana soudha"
     },
     {
       "id": "lalbagh",
