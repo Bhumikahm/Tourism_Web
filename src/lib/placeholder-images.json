@@ -1,3 +1,76 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-skyline",
+      "description": "Bengaluru skyline at dusk",
+      "imageUrl": "https://images.unsplash.com/photo-1610696995907-f943789a9125?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxiZW5nYWx1cnUlMjBza3lsaW5lfGVufDB8fHx8MTc2NjA0NDk4OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bengaluru skyline"
+    },
+    {
+      "id": "lalbagh",
+      "description": "Lalbagh Botanical Garden's glass house",
+      "imageUrl": "https://images.unsplash.com/photo-1660556545220-f330b0d19082?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxsYWxiYWdoJTIwZ2FyZGVufGVufDB8fHx8MTc2NjA0NDk4OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lalbagh garden"
+    },
+    {
+      "id": "cubbon-park",
+      "description": "Lush greenery of Cubbon Park",
+      "imageUrl": "https://images.unsplash.com/photo-1648994176530-f2821a75e45a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjdWJib24lMjBwYXJrfGVufDB8fHx8MTc2NjA0NDk4OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cubbon park"
+    },
+    {
+      "id": "bangalore-palace",
+      "description": "The majestic Bangalore Palace",
+      "imageUrl": "https://images.unsplash.com/photo-1706517080454-316efb0f0826?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YmFuZ2Fsb3JlJTIwcGFsYWNlfGVufDB8fHx8MTc2NjA0NDk4OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bangalore palace"
+    },
+    {
+      "id": "vidhana-soudha",
+      "description": "The grand Vidhana Soudha government building",
+      "imageUrl": "https://images.unsplash.com/photo-1675589412450-571c4a5afe6e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx2aWRoYW5hJTIwc291ZGhhfGVufDB8fHx8MTc2NjA0NDk4OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vidhana soudha"
+    },
+    {
+      "id": "iskcon-temple",
+      "description": "The serene ISKCON Temple in Bengaluru",
+      "imageUrl": "https://images.unsplash.com/photo-1621355310264-03958a95f6d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxpc2tjb24lMjB0ZW1wbGV8ZW58MHx8fHwxNzY2MDQ0OTg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "iskcon temple"
+    },
+    {
+      "id": "dosa",
+      "description": "Crispy Masala Dosa, a South Indian delicacy",
+      "imageUrl": "https://images.unsplash.com/photo-1694849789325-914b71ab4075?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtYXNhbGElMjBkb3NhfGVufDB8fHx8MTc2NTk5Njk5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "masala dosa"
+    },
+    {
+      "id": "idli-vada",
+      "description": "Soft Idlis and crispy Vadas with chutney",
+      "imageUrl": "https://images.unsplash.com/photo-1730191843435-073792ba22bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxpZGxpJTIwdmFkYXxlbnwwfHx8fDE3NjYwNDQ5ODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "idli vada"
+    },
+    {
+      "id": "filter-coffee",
+      "description": "Traditional South Indian filter coffee",
+      "imageUrl": "https://images.unsplash.com/photo-1522012188892-24beb302783d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxmaWx0ZXIlMjBjb2ZmZWV8ZW58MHx8fHwxNzY2MDQ0OTkwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "filter coffee"
+    },
+    {
+      "id": "it-park",
+      "description": "A modern IT park in Bengaluru",
+      "imageUrl": "https://images.unsplash.com/photo-1716107368227-3af7ea116260?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxpdCUyMHBhcmt8ZW58MHx8fHwxNzY2MDQ0OTkwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "it park"
+    },
+    {
+      "id": "nightlife",
+      "description": "Vibrant nightlife scene in a Bengaluru pub",
+      "imageUrl": "https://images.unsplash.com/photo-1680195729973-43fa0276ccb6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwdWIlMjBuaWdodGxpZmV8ZW58MHx8fHwxNzY2MDQ0OTg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pub nightlife"
+    },
+    {
+      "id": "culture-festival",
+      "description": "A colorful cultural festival in Karnataka",
+      "imageUrl": "https://images.unsplash.com/photo-1716714607603-8aa6a2f16d84?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxrYXJuYXRha2ElMjBmZXN0aXZhbHxlbnwwfHx8fDE3NjYwNDQ5ODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "karnataka festival"
+    }
+  ]
 }
