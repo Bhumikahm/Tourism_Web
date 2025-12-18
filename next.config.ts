@@ -117,6 +117,12 @@ const nextConfig: NextConfig = {
         hostname: 'worldculturefest.org',
         port: '',
         pathname: '/**',
+      },
+      {
+        protocol: 'https',
+        hostname: 'i0.wp.com',
+        port: '',
+        pathname: '/**',
       }
     ],
   },
