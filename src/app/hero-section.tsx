@@ -6,7 +6,7 @@ import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 
 export default function HeroSection() {
-  const heroImage = PlaceHolderImages.find(img => img.id === 'vidhana-soudha');
+  const heroImage = PlaceHolderImages.find(img => img.id === 'hero-image');
 
   return (
     <section className="relative h-[70vh] md:h-[90vh] w-full flex items-center justify-center text-center text-white">

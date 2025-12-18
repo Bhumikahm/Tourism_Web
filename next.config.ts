@@ -33,6 +33,12 @@ const nextConfig: NextConfig = {
         hostname: 'cbvalueaddrealty.in',
         port: '',
         pathname: '/**',
+      },
+      {
+        protocol: 'https',
+        hostname: 'tse2.mm.bing.net',
+        port: '',
+        pathname: '/**',
       }
     ],
   },

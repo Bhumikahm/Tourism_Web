@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "vidhana-soudha",
-      "description": "A view of Jayanagar, a bustling locality in Bengaluru.",
-      "imageUrl": "https://cbvalueaddrealty.in/wp-content/uploads/2022/05/jayanagar-location.jpg",
-      "imageHint": "jayanagar street"
+      "description": "The magnificent Vidhana Soudha, the seat of the state legislature of Karnataka.",
+      "imageUrl": "https://tse2.mm.bing.net/th/id/OIP.jZGNSmVnunV4gXDBtX1yRQHaFj?pid=Api&P=0&h=220",
+      "imageHint": "vidhana soudha"
     },
     {
       "id": "lalbagh",
@@ -51,61 +51,61 @@
     {
       "id": "pani-puri",
       "description": "Hollow, crispy spheres filled with tangy water and potatoes.",
-      "imageUrl": "https://images.unsplash.com/photo-1760263051331-0e4d3dafc9ff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwYW5pJTIwcHVyaXxlbnwwfHx8fDE3NjU5OTY5OTh8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1760263051331-0e4d3dafc9ff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwYW5pJTIwcHVyaXxlbnwwfHx8fDE3NjU5OTY5OTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "pani puri"
     },
     {
       "id": "masala-puri",
       "description": "Crushed puris topped with a hot gravy of peas and spices.",
-      "imageUrl": "https://images.unsplash.com/photo-1711288339249-acb55015324d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYXNhbGElMjBwdXJpfGVufDB8fHx8MTc2Nzc5OTY4NXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1711288339249-acb55015324d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYXNhbGElMjBwdXJpfGVufDB8fHx8MTc2Nzc5OTY4NXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "masala puri"
     },
     {
       "id": "shopping-street",
       "description": "A bustling shopping street in Bengaluru.",
-      "imageUrl": "https://images.unsplash.com/photo-1583394825941-47c3e74b3353?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb21tZXJjaWFsJTIwc3RyZWV0JTIwc2hvcHBpbmd8ZW58MHx8fHwxNzY2MDQ4OTg5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1583394825941-47c3e74b3353?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb21tZXJjaWFsJTIwc3RyZWV0JTIwc2hvcHBpbmd8ZW58MHx8fHwxNzY2MDQ4OTg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "shopping street"
     },
     {
       "id": "it-park",
       "description": "A modern IT park in Bengaluru",
-      "imageUrl": "https://images.unsplash.com/photo-1716107368227-3af7ea116260?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxpdCUyMHBhcmt8ZW58MHx8fHwxNzY2MDQ0OTkwfDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1716107368227-3af7ea116260?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxpdCUyMHBhcmt8ZW58MHx8fHwxNzY2MDQ0OTkwfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "it park"
     },
     {
       "id": "nightlife",
       "description": "Vibrant nightlife scene in a Bengaluru pub",
-      "imageUrl": "https://images.unsplash.com/photo-1680195729973-43fa0276ccb6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwdWIlMjBuaWdodGxpZmV8ZW58MHx8fHwxNzY2MDQ0OTg5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1680195729973-43fa0276ccb6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwdWIlMjBuaWdodGxpZmV8ZW58MHx8fHwxNzY2MDQ0OTg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "pub nightlife"
     },
     {
       "id": "culture-festival",
       "description": "A colorful cultural festival in Karnataka",
-      "imageUrl": "https://images.unsplash.com/photo-1716714607603-8aa6a2f16d84?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxrYXJuYXRha2ElMjBmZXN0aXZhbHxlbnwwfHx8fDE3NjYwNDQ5ODl8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1716714607603-8aa6a2f16d84?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxrYXJuYXRha2ElMjBmZXN0aXZhbHxlbnwwfHx8fDE3NjYwNDQ5ODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "karnataka festival"
     },
     {
       "id": "kempegowda-fort",
       "description": "Remains of the old Bengaluru fort, originally built by Kempe Gowda I.",
-      "imageUrl": "https://images.unsplash.com/photo-1734455937991-01f528d6b633?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxiYW5nYWxvcmUlMjBmb3J0fGVufDB8fHx8MTc2NjA0NTE3NXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1734455937991-01f528d6b633?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxiYW5nYWxvcmUlMjBmb3J0fGVufDB8fHx8MTc2NjA0NTE3NXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "bangalore fort"
     },
     {
       "id": "tipu-sultan-palace",
       "description": "An exquisite example of Indo-Islamic architecture, this palace was the summer residence of the Mysorean ruler Tipu Sultan.",
-      "imageUrl": "https://images.unsplash.com/photo-1759685640297-6c353f4aefe8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx0aXB1JTIwcGFsYWNlfGVufDB8fHx8MTc2NjA0NjM4MXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1759685640297-6c353f4aefe8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx0aXB1JTIwcGFsYWNlfGVufDB8fHx8MTc2NjA0NjM4MXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "tipu palace"
     },
     {
       "id": "modern-art-gallery",
       "description": "Housed in the heritage Manikyavelu Mansion, this gallery showcases a vast collection of modern Indian art.",
-      "imageUrl": "https://images.unsplash.com/photo-1582555172866-f73bb12a2ab3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhcnQlMjBnYWxsZXJ5fGVufDB8fHx8MTc2NjAzNDI0OHww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1582555172866-f73bb12a2ab3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhcnQlMjBnYWxsZXJ5fGVufDB8fHx8fDE3NjYwMzQyNDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "art gallery"
     },
     {
       "id": "visvesvaraya-museum",
       "description": "An interactive science and technology museum named after the renowned engineer Sir M. Visvesvaraya.",
-      "imageUrl": "https://images.unsplash.com/photo-1564069057260-0f30181cff68?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzY2llbmNlJTIwbXVzZXVtfGVufDB8fHx8MTc2NjA0NjM4MXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1564069057260-0f30181cff68?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzY2llbmNlJTIwbXVzZXVtfGVufDB8fHx8MTc2NjA0NjM4MXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "science museum"
     }
   ]
