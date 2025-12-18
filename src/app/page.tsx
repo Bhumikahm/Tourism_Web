@@ -4,6 +4,7 @@ import AttractionsSection from '@/app/attractions-section';
 import FoodSection from '@/app/food-section';
 import TechNightlifeSection from '@/app/tech-nightlife-section';
 import CultureSection from '@/app/culture-section';
+import HistorySection from './history-section';
 import TravelGuideSection from '@/app/travel-guide-section';
 import TripPlannerSection from '@/app/trip-planner-section';
 import Footer from '@/components/footer';
@@ -16,8 +17,9 @@ export default function Home() {
         <HeroSection />
         <AttractionsSection />
         <FoodSection />
-        <TechNightlifeSection />
         <CultureSection />
+        <HistorySection />
+        <TechNightlifeSection />
         <TravelGuideSection />
         <TripPlannerSection />
       </main>

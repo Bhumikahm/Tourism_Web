@@ -3,11 +3,11 @@ import ImageCard from '@/components/image-card';
 import { SectionWrapper } from '@/components/section-wrapper';
 
 const attractions = [
-  { id: 'lalbagh', title: 'Lalbagh Botanical Garden', description: 'A haven for nature lovers with a famous glass house.' },
-  { id: 'cubbon-park', title: 'Cubbon Park', description: 'A landmark \'lung\' area of the city, ideal for strolls.' },
-  { id: 'bangalore-palace', title: 'Bangalore Palace', description: 'Explore the epitome of grandeur and architecture.' },
-  { id: 'vidhana-soudha', title: 'Vidhana Soudha', description: 'An imposing building housing the state legislature.' },
-  { id: 'iskcon-temple', title: 'ISKCON Temple', description: 'A blend of modern technology and spiritual harmony.' },
+  { id: 'lalbagh', title: 'Lalbagh Botanical Garden', description: 'Commissioned by Hyder Ali in 1760, this garden was later finished by his son, Tipu Sultan. It houses a rare collection of tropical plants and a glass house inspired by London\'s Crystal Palace.' },
+  { id: 'cubbon-park', title: 'Cubbon Park', description: 'Established in 1870, this park is a lush, 300-acre green space in the city\'s heart. It’s home to numerous statues, historic buildings, and rich flora.' },
+  { id: 'bangalore-palace', title: 'Bangalore Palace', description: 'Built in 1887, this Tudor-style palace was inspired by England\'s Windsor Castle. It offers a glimpse into the opulent lives of the Wadiyar dynasty.' },
+  { id: 'vidhana-soudha', title: 'Vidhana Soudha', description: 'A monumental Dravidian-style building constructed in 1956. It is the seat of the state legislature of Karnataka and a symbol of state pride.' },
+  { id: 'iskcon-temple', title: 'ISKCON Temple', description: 'Opened in 1997, this is one of the largest ISKCON temples in the world, blending modern architecture with traditional spiritual elements.' },
 ];
 
 export default function AttractionsSection() {

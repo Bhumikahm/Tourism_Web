@@ -7,6 +7,7 @@ export default function Header() {
     { href: '#attractions', label: 'Attractions' },
     { href: '#food', label: 'Food' },
     { href: '#culture', label: 'Culture' },
+    { href: '#history', label: 'History' },
     { href: '#guide', label: 'Guide' },
   ];
 
