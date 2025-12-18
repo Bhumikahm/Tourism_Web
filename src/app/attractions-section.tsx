@@ -3,9 +3,9 @@ import ImageCard from '@/components/image-card';
 import { SectionWrapper } from '@/components/section-wrapper';
 
 const attractions = [
-  { id: 'lalbagh', title: 'Lalbagh Botanical Garden', description: 'Commissioned by Hyder Ali in 1760, this garden was later finished by his son, Tipu Sultan. It houses a rare collection of tropical plants and a glass house inspired by London\'s Crystal Palace.' },
-  { id: 'cubbon-park', title: 'Cubbon Park', description: 'Established in 1870, this park is a lush, 300-acre green space in the city\'s heart. It’s home to numerous statues, historic buildings, and rich flora.' },
-  { id: 'bangalore-palace', title: 'Bangalore Palace', description: 'Built in 1887, this Tudor-style palace was inspired by England\'s Windsor Castle. It offers a glimpse into the opulent lives of the Wadiyar dynasty.' },
+  { id: 'lalbagh', title: 'Lalbagh Botanical Garden', description: 'Commissioned by Hyder Ali in 1760 and completed by his son, Tipu Sultan, this garden is a treasure of botanical wonders. It houses a rare collection of tropical and subtropical plants, a serene lake, and the iconic Glass House, modeled after London\'s Crystal Palace, which hosts biannual flower shows.' },
+  { id: 'cubbon-park', title: 'Cubbon Park', description: 'Established in 1870 by Sir John Meade, Cubbon Park is a 300-acre green oasis in the heart of the city. It is home to numerous statues of famous personalities, majestic neo-classical buildings like the State Central Library, and a rich diversity of flora, making it a popular spot for relaxation and recreation.' },
+  { id: 'bangalore-palace', title: 'Bangalore Palace', description: 'Built in 1887 by King Chamarajendra Wadiyar X, this palace is a magnificent example of Tudor-style architecture, inspired by England\'s Windsor Castle. Its opulent interiors, adorned with elegant woodwork, floral motifs, and priceless paintings, offer a fascinating glimpse into the royal heritage of the Wadiyar dynasty.' },
   { id: 'vidhana-soudha', title: 'Vidhana Soudha', description: 'A monumental Dravidian-style building constructed in 1956. It is the seat of the state legislature of Karnataka and a symbol of state pride.' },
   { id: 'iskcon-temple', title: 'ISKCON Temple', description: 'Opened in 1997, this is one of the largest ISKCON temples in the world, blending modern architecture with traditional spiritual elements.' },
 ];

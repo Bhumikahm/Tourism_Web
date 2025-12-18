@@ -20,37 +20,37 @@
     },
     {
       "id": "bangalore-palace",
-      "description": "The majestic Bangalore Palace",
+      "description": "Built in 1887, this Tudor-style palace was inspired by England's Windsor Castle. It offers a glimpse into the opulent lives of the Wadiyar dynasty.",
       "imageUrl": "https://images.unsplash.com/photo-1706517080454-316efb0f0826?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YmFuZ2Fsb3JlJTIwcGFsYWNlfGVufDB8fHx8MTc2NjA0NDk4OXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "bangalore palace"
     },
     {
       "id": "vidhana-soudha",
-      "description": "The grand Vidhana Soudha government building",
+      "description": "A monumental Dravidian-style building constructed in 1956. It is the seat of the state legislature of Karnataka and a symbol of state pride.",
       "imageUrl": "https://images.unsplash.com/photo-1675589412450-571c4a5afe6e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx2aWRoYW5hJTIwc291ZGhhfGVufDB8fHx8MTc2NjA0NDk4OXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "vidhana soudha"
     },
     {
       "id": "iskcon-temple",
-      "description": "The serene ISKCON Temple in Bengaluru",
+      "description": "Opened in 1997, this is one of the largest ISKCON temples in the world, blending modern architecture with traditional spiritual elements.",
       "imageUrl": "https://images.unsplash.com/photo-1621355310264-03958a95f6d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxpc2tjb24lMjB0ZW1wbGV8ZW58MHx8fHwxNzY2MDQ0OTg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "iskcon temple"
     },
     {
       "id": "dosa",
-      "description": "Crispy Masala Dosa, a South Indian delicacy",
+      "description": "A crispy rice pancake filled with spiced potatoes.",
       "imageUrl": "https://images.unsplash.com/photo-1694849789325-914b71ab4075?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtYXNhbGElMjBkb3NhfGVufDB8fHx8MTc2NTk5Njk5OHww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "masala dosa"
     },
     {
       "id": "idli-vada",
-      "description": "Soft Idlis and crispy Vadas with chutney",
+      "description": "Steamed rice cakes and savory donuts, a breakfast staple.",
       "imageUrl": "https://images.unsplash.com/photo-1730191843435-073792ba22bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxpZGxpJTIwdmFkYXxlbnwwfHx8fDE3NjYwNDQ5ODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "idli vada"
     },
     {
       "id": "filter-coffee",
-      "description": "Traditional South Indian filter coffee",
+      "description": "The authentic, aromatic coffee of South India.",
       "imageUrl": "https://images.unsplash.com/photo-1522012188892-24beb302783d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxmaWx0ZXIlMjBjb2ZmZWV8ZW58MHx8fHwxNzY2MDQ0OTkwfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "filter coffee"
     },

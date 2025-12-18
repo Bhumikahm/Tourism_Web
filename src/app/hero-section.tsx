@@ -6,23 +6,21 @@ import Link from 'next/link';
 export default function HeroSection() {
   const heroImage = PlaceHolderImages.find(img => img.id === 'hero-skyline');
 
-  if (!heroImage) {
-    return null;
-  }
-
   return (
     <section className="relative h-[70vh] md:h-[90vh] w-full flex items-center justify-center text-center text-white">
-      <div className="absolute inset-0 z-0">
-        <Image
-          src={heroImage.imageUrl}
-          alt={heroImage.description}
-          fill
-          priority
-          className="object-cover"
-          data-ai-hint={heroImage.imageHint}
-        />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/30 to-transparent" />
-      </div>
+      {heroImage && (
+        <div className="absolute inset-0 z-0">
+          <Image
+            src={heroImage.imageUrl}
+            alt={heroImage.description}
+            fill
+            priority
+            className="object-cover"
+            data-ai-hint={heroImage.imageHint}
+          />
+          <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/30 to-transparent" />
+        </div>
+      )}
       <div className="relative z-10 p-4 max-w-4xl mx-auto">
         <h1 className="text-5xl md:text-7xl font-extrabold tracking-tight drop-shadow-lg leading-tight">
           Discover Bengaluru
@@ -42,5 +40,3 @@ export default function HeroSection() {
     </section>
   );
 }
-
-    
