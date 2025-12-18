@@ -36,13 +36,13 @@ const nextConfig: NextConfig = {
       },
       {
         protocol: 'https',
-        hostname: 'tse2.mm.bing.net',
+        hostname: 'www.holidify.com',
         port: '',
         pathname: '/**',
       },
       {
         protocol: 'https',
-        hostname: 'www.holidify.com',
+        hostname: 'www.bontravelindia.com',
         port: '',
         pathname: '/**',
       }
