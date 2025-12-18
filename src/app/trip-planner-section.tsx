@@ -89,7 +89,7 @@ export default function TripPlannerSection() {
         </Card>
 
         <div className="h-full">
-            {state.message === 'success' && state.data ? (
+            {state.message === 'success' && state.data && state.data.itinerary ? (
               <Card className="h-full bg-background">
                 <CardHeader>
                   <CardTitle>Your Custom Itinerary</CardTitle>
