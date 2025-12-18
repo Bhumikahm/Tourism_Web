@@ -63,6 +63,12 @@ const nextConfig: NextConfig = {
         hostname: 'www.seema.com',
         port: '',
         pathname: '/**',
+      },
+      {
+        protocol: 'https',
+        hostname: 'www.fabhotels.com',
+        port: '',
+        pathname: '/**',
       }
     ],
   },

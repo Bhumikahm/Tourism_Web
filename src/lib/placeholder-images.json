@@ -62,9 +62,9 @@
     },
     {
       "id": "shopping-street",
-      "description": "A bustling shopping street in Bengaluru.",
-      "imageUrl": "https://images.unsplash.com/photo-1583394825941-47c3e74b3353?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb21tZXJjaWFsJTIwc3RyZWV0JTIwc2hvcHBpbmd8ZW58MHx8fHwxNzY2MDQ4OTg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "shopping street"
+      "description": "A view of MG Road in Bangalore, a popular shopping destination.",
+      "imageUrl": "https://www.fabhotels.com/blog/wp-content/uploads/2019/11/MG-Road-Bangalore.jpg",
+      "imageHint": "mg road"
     },
     {
       "id": "it-park",
