@@ -99,11 +99,15 @@ const nextConfig: NextConfig = {
         hostname: 'i2.wp.com',
         port: '',
         pathname: '/**',
+      },
+      {
+        protocol: 'https',
+        hostname: 'www.awesomecuisine.com',
+        port: '',
+        pathname: '/**',
       }
     ],
   },
 };
 
 export default nextConfig;
-
-    
