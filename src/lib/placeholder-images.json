@@ -57,13 +57,13 @@
     {
       "id": "bisi-bele-bath",
       "description": "A rich and spicy lentil rice dish, a Karnataka specialty.",
-      "imageUrl": "https://images.unsplash.com/photo-1663953549556-c736a5369b76?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzOTE5MDR8MHwxfHNlYXJjaHwxfHxCaXNpJTIwQmVsZSUyMEJhdGh8ZW58MHx8fHwxNzE5OTI1OTUxfDA&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1648854947054-432af7faca56?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YmlzaSUyMGJlbGUlMjBiYXRofGVufDB8fHx8MTc2NjA0ODk1OXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "bisi bele bath"
     },
     {
       "id": "rava-idli",
       "description": "Steamed semolina cakes, a popular twist on the classic idli.",
-      "imageUrl": "https://images.unsplash.com/photo-1663953549591-b3b04c865181?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzOTE5MDR8MHwxfHNlYXJjaHwxfHxSYXZhJTIwSWRsaXxlbnwwfHx8fDE3MTk5MjU5ODV8MA&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageUrl": "https://picsum.photos/seed/ravaidli/600/400",
       "imageHint": "rava idli"
     },
     {
