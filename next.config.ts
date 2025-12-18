@@ -87,6 +87,12 @@ const nextConfig: NextConfig = {
         hostname: 'i.ytimg.com',
         port: '',
         pathname: '/**',
+      },
+      {
+        protocol: 'https',
+        hostname: 'ministryofcurry.com',
+        port: '',
+        pathname: '/**',
       }
     ],
   },
