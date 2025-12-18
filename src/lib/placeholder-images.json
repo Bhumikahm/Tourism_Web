@@ -55,18 +55,6 @@
       "imageHint": "filter coffee"
     },
     {
-      "id": "bisi-bele-bath",
-      "description": "A rich and spicy lentil rice dish, a Karnataka specialty.",
-      "imageUrl": "https://images.unsplash.com/photo-1662915674253-15033c457577?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiaXNpJTIwYmVsZSUyMGJhdGh8ZW58MHx8fHwxNzY3NjA4MTU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "bisi bele bath"
-    },
-    {
-      "id": "rava-idli",
-      "description": "Steamed semolina cakes, a popular twist on the classic idli.",
-      "imageUrl": "https://images.unsplash.com/photo-1606823354457-3b2b2c9b4f0e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxyYXZhJTIwaWRsaXxlbnwwfHx8fDE3Njc2MDgxNjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "rava idli"
-    },
-    {
       "id": "pani-puri",
       "description": "Hollow, crispy spheres filled with tangy water and potatoes.",
       "imageUrl": "https://images.unsplash.com/photo-1760263051331-0e4d3dafc9ff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwYW5pJTIwcHVyaXxlbnwwfHx8fDE3NjU5OTY5OTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
