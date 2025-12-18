@@ -105,6 +105,12 @@ const nextConfig: NextConfig = {
         hostname: 'www.awesomecuisine.com',
         port: '',
         pathname: '/**',
+      },
+      {
+        protocol: 'https',
+        hostname: 'images.indianexpress.com',
+        port: '',
+        pathname: '/**',
       }
     ],
   },
