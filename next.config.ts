@@ -111,6 +111,12 @@ const nextConfig: NextConfig = {
         hostname: 'images.indianexpress.com',
         port: '',
         pathname: '/**',
+      },
+      {
+        protocol: 'https',
+        hostname: 'worldculturefest.org',
+        port: '',
+        pathname: '/**',
       }
     ],
   },
