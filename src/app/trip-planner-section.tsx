@@ -14,7 +14,7 @@ import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
 
 interface ItineraryItem {
   day: number;
-  timeOfDay: string;
+  time: string;
   activity: string;
   description: string;
 }
@@ -36,7 +36,7 @@ export default function TripPlannerSection() {
       toast({
         variant: 'destructive',
         title: 'Oops! Something went wrong.',
-        description: state.message,
+        description: state.errors?._form?.[0] || 'An unknown error occurred.',
       });
     }
   }, [state, toast]);
@@ -88,11 +88,11 @@ export default function TripPlannerSection() {
                 <CardHeader>
                   <CardTitle>Your Custom Itinerary</CardTitle>
                 </CardHeader>
-                <CardContent className="space-y-6">
+                <CardContent className="space-y-6 max-h-[60vh] overflow-y-auto">
                   {state.data.itinerary.map((item, index) => (
                      <div key={index} className="relative pl-8">
                        <div className="absolute left-0 top-1 flex h-6 w-6 items-center justify-center rounded-full bg-primary text-primary-foreground font-bold">{item.day}</div>
-                       <h4 className="font-semibold text-accent">{item.timeOfDay}: {item.activity}</h4>
+                       <h4 className="font-semibold text-accent">{item.time}: {item.activity}</h4>
                        <p className="text-muted-foreground">{item.description}</p>
                      </div>
                   ))}

@@ -20,9 +20,17 @@ const TripPlannerInputSchema = z.object({
 
 export type TripPlannerInput = z.infer<typeof TripPlannerInputSchema>;
 
-const TripPlannerOutputSchema = z.object({
-  itinerary: z.string().describe('A personalized itinerary with relevant locations and activities.'),
+const ItineraryItemSchema = z.object({
+    day: z.number().describe('The day of the activity.'),
+    time: z.string().describe('The time of day for the activity (e.g., Morning, Afternoon, Evening).'),
+    activity: z.string().describe('The name of the activity or place to visit.'),
+    description: z.string().describe('A brief description of the activity and why it fits the user\'s interests.')
 });
+
+const TripPlannerOutputSchema = z.object({
+  itinerary: z.array(ItineraryItemSchema).describe('A personalized itinerary with relevant locations and activities for each day.'),
+});
+
 
 export type TripPlannerOutput = z.infer<typeof TripPlannerOutputSchema>;
 
@@ -36,12 +44,13 @@ const prompt = ai.definePrompt({
   output: {schema: TripPlannerOutputSchema},
   prompt: `You are an expert travel guide for Bengaluru, Karnataka.
   A tourist is visiting Bengaluru and wants a personalized itinerary based on their interests and the duration of their stay.
-  Suggest an itinerary that includes relevant locations and activities.
+  Suggest a detailed, day-by-day itinerary that includes relevant locations and activities. Be creative and practical.
+  For each item in the itinerary, provide the day, time of day (Morning, Afternoon, Evening), the activity, and a short description.
 
   Interests: {{{interests}}}
   Duration: {{{duration}}} days
 
-  Itinerary:`, // No need to HTML escape in .ts files
+  Generate the itinerary now.`,
 });
 
 const tripPlannerFlow = ai.defineFlow(
