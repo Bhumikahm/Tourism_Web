@@ -93,6 +93,12 @@ const nextConfig: NextConfig = {
         hostname: 'ministryofcurry.com',
         port: '',
         pathname: '/**',
+      },
+      {
+        protocol: 'https',
+        hostname: 'i2.wp.com',
+        port: '',
+        pathname: '/**',
       }
     ],
   },
