@@ -34,10 +34,16 @@ export async function planTripAction(prevState: any, formData: FormData) {
       interests: validatedFields.data.interests,
       duration: durationNum,
     });
+
+    if (!result || !result.itinerary) {
+      throw new Error('The AI failed to generate a valid itinerary. Please try again.');
+    }
     
     return { message: 'success', data: result };
   } catch (e: any) {
     console.error(e);
-    return { message: 'error', data: null, errors: { _form: [e.message || 'Failed to generate itinerary. Please try again.'] } };
+    // Ensure we are passing a helpful message.
+    const errorMessage = e instanceof Error ? e.message : 'Failed to generate itinerary. Please try again.';
+    return { message: 'error', data: null, errors: { _form: [errorMessage] } };
   }
 }
