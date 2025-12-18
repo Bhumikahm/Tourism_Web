@@ -113,6 +113,24 @@
       "description": "Bengaluru skyline, a blend of tradition and technology.",
       "imageUrl": "https://www.holidify.com/images/cmsuploads/compressed/attr_wiki_2838_20190305154327.jpg",
       "imageHint": "bangalore skyline"
+    },
+    {
+      "id": "bisi-bele-bath",
+      "description": "A traditional South Indian dish, Bisi Bele Bath, served hot.",
+      "imageUrl": "https://images.unsplash.com/photo-1583534778255-5d67d3dcf95d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxiaXNpJTIwYmVsZSUyMGJhdGh8ZW58MHx8fHwxNzY2MDQ4OTU5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bisi bele bath"
+    },
+    {
+      "id": "rava-idli",
+      "description": "Steamed semolina cakes, a popular breakfast item.",
+      "imageUrl": "https://picsum.photos/seed/ravaidli/600/400",
+      "imageHint": "rava idli"
+    },
+    {
+      "id": "benne-dosa",
+      "description": "A delicious and soft butter masala dosa.",
+      "imageUrl": "https://picsum.photos/seed/bennedosa/600/400",
+      "imageHint": "benne dosa"
     }
   ]
 }
