@@ -75,7 +75,7 @@
     {
       "id": "nightlife",
       "description": "Vibrant nightlife scene in a Bengaluru pub",
-      "imageUrl": "https://images.unsplash.com/photo-1680195729973-43fa0276ccb6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwdWIlMjBuaWdodGxpZmV8ZW58MHx8fHwxNzY2MDQ0OTg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1680195729973-43fa0276ccb6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwdWIlMjBuaWdodGxpZmV8ZW58MHx8fHwxNzY2MDQ0OTg5fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "pub nightlife"
     },
     {
@@ -93,13 +93,13 @@
     {
       "id": "tipu-sultan-palace",
       "description": "An exquisite example of Indo-Islamic architecture, this palace was the summer residence of the Mysorean ruler Tipu Sultan.",
-      "imageUrl": "https://images.unsplash.com/photo-1759685640297-6c353f4aefe8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx0aXB1JTIwcGFsYWNlfGVufDB8fHx8MTc2NjA0NjM4MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1759685640297-6c353f4aefe8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx0aXB1JTIwcGFsYWNlfGVufDB8fHx8MTc2NjA0NjM4MXww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "tipu palace"
     },
     {
       "id": "modern-art-gallery",
       "description": "Housed in the heritage Manikyavelu Mansion, this gallery showcases a vast collection of modern Indian art.",
-      "imageUrl": "https://images.unsplash.com/photo-1582555172866-f73bb12a2ab3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhcnQlMjBnYWxsZXJ5fGVufDB8fHx8MTc2NjAzNDI0OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1582555172866-f73bb12a2ab3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhcnQlMjBnYWxsZXJ5fGVufDB8fHx8MTc2NjAzNDI0OHww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "art gallery"
     },
     {
