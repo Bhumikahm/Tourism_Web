@@ -61,6 +61,24 @@
       "imageHint": "masala puri"
     },
     {
+      "id": "dahi-puri",
+      "description": "Crispy shells filled with yogurt, potatoes, and chutneys.",
+      "imageUrl": "https://picsum.photos/seed/10/600/400",
+      "imageHint": "dahi puri"
+    },
+    {
+      "id": "sev-puri",
+      "description": "Flat puris topped with potatoes, onions, and a variety of chutneys.",
+      "imageUrl": "https://picsum.photos/seed/11/600/400",
+      "imageHint": "sev puri"
+    },
+    {
+      "id": "bhel-puri",
+      "description": "A savory snack made of puffed rice, vegetables, and a tangy tamarind sauce.",
+      "imageUrl": "https://images.unsplash.com/photo-1651779472865-9f4b7389b7b1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxiaGVsJTIwcHVyaXxlbnwwfHx8fDE3NjYwNTkzNjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bhel puri"
+    },
+    {
       "id": "shopping-street",
       "description": "A view of MG Road in Bangalore, a popular shopping destination.",
       "imageUrl": "https://www.fabhotels.com/blog/wp-content/uploads/2019/11/MG-Road-Bangalore.jpg",
