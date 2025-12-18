@@ -32,11 +32,17 @@ export default function TripPlannerSection() {
   const { toast } = useToast();
 
   useEffect(() => {
-    if (state.message === 'error' || (state.message === 'Invalid form data.' && !state.errors)) {
+    if (state.message === 'error' && state.errors?._form?.[0]) {
       toast({
         variant: 'destructive',
         title: 'Oops! Something went wrong.',
-        description: state.errors?._form?.[0] || 'An unknown error occurred.',
+        description: state.errors._form[0],
+      });
+    } else if (state.message === 'Invalid form data.' && !state.errors) {
+       toast({
+        variant: 'destructive',
+        title: 'Oops! Something went wrong.',
+        description: 'An unknown form error occurred.',
       });
     }
   }, [state, toast]);
