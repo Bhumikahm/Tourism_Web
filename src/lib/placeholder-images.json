@@ -1,7 +1,7 @@
 {
   "placeholderImages": [
     {
-      "id": "hero-skyline",
+      "id": "vidhana-soudha",
       "description": "Vidhana Soudha in Bengaluru illuminated at night",
       "imageUrl": "https://images.unsplash.com/photo-1594009732108-d3db6de69a84?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx2aWRoYW5hJTIwc291ZGhhfGVufDB8fHx8MTc2NjA0NDk4OXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "vidhana soudha night"
@@ -23,12 +23,6 @@
       "description": "Built in 1887, this Tudor-style palace was inspired by England's Windsor Castle. It offers a glimpse into the opulent lives of the Wadiyar dynasty.",
       "imageUrl": "https://images.unsplash.com/photo-1706517080454-316efb0f0826?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YmFuZ2Fsb3JlJTIwcGFsYWNlfGVufDB8fHx8MTc2NjA0NDk4OXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "bangalore palace"
-    },
-    {
-      "id": "vidhana-soudha",
-      "description": "A monumental Dravidian-style building constructed in 1956. It is the seat of the state legislature of Karnataka and a symbol of state pride.",
-      "imageUrl": "https://images.unsplash.com/photo-1594009732108-d3db6de69a84?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx2aWRoYW5hJTIwc291ZGhhfGVufDB8fHx8MTc2NjA0NDk4OXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "vidhana soudha night"
     },
     {
       "id": "iskcon-temple",
@@ -87,7 +81,7 @@
     {
       "id": "culture-festival",
       "description": "A colorful cultural festival in Karnataka",
-      "imageUrl": "https://images.unsplash.com/photo-1716714607603-8aa6a2f16d84?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxrYXJuYXRha2ElMjBmZXN0aXZhbHxlbnwwfHx8fDE3NjYwNDQ5ODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1716714607603-8aa6a2f16d84?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxrYXJuYXRha2ElMjBmZXN0aXZhbHxlbnwwfHx8fDE3NjYwNDQ5ODl8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "karnataka festival"
     },
     {
