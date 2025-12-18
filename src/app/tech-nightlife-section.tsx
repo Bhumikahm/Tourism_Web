@@ -27,9 +27,13 @@ export default function TechNightlifeSection() {
             </div>
           )}
         </div>
-        <div className="mt-12 lg:mt-0">
+        <div>
+          <h2 className="text-3xl md:text-4xl font-bold text-primary mb-4">Vibrant Nightlife</h2>
+          <p className="text-lg text-muted-foreground mb-6">
+            When the sun sets, Bengaluru comes alive with its energetic nightlife. From trendy pubs in Indiranagar to microbreweries in Koramangala, there's a spot for every mood to unwind and socialize.
+          </p>
            {nightlifeImage && (
-            <div className="rounded-lg overflow-hidden shadow-lg mb-6">
+            <div className="rounded-lg overflow-hidden shadow-lg">
               <Image
                 src={nightlifeImage.imageUrl}
                 alt={nightlifeImage.description}
@@ -40,10 +44,6 @@ export default function TechNightlifeSection() {
               />
             </div>
           )}
-          <h2 className="text-3xl md:text-4xl font-bold text-primary mb-4">Vibrant Nightlife</h2>
-          <p className="text-lg text-muted-foreground">
-            When the sun sets, Bengaluru comes alive with its energetic nightlife. From trendy pubs in Indiranagar to microbreweries in Koramangala, there's a spot for every mood to unwind and socialize.
-          </p>
         </div>
       </div>
     </SectionWrapper>
